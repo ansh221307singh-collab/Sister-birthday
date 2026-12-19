@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Akanksha Birthday",
+  "description": "A cinematic interactive birthday tribute crafted for Dr. Akanksha featuring 3D scenes, animated ECG heartbeat storytelling, voice message playback, and a grand finale reveal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
